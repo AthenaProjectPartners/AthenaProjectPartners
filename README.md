@@ -28,7 +28,7 @@ Legal, procurement, finance, and consulting professionals frequently face an unc
 **ATHENA keeps the entire workflow on your own Mac:**
 
 - **Deterministic Multi-Format Comparison:** Compare PDF, Word (`.docx`), Excel (`.xlsx`), RTF, CSV/TSV, and plain-text revisions locally with verbatim source quotes and exact physical page citations.
-- **Cross-Border Financial & Clause Verification:** Exact multi-currency decimal deltas (`USD`, `EUR`, `GBP`, `TRY`, `CHF`, `CAD`, `AUD`), payment-window shifts (`Net 30 → Net 90`), ambiguous date flags, VAT/IBAN syntax checks, and deterministic escalation playbooks.
+- **Cross-Border Financial & Clause Verification:** English macOS interface with deterministic multi-currency decimal deltas (30+ ISO-4217 currencies), 80+ country ISO 13616 IBAN validation, multilingual document/OCR support, payment-window shifts, ambiguous date flags, global indirect-tax checks (`VAT`/`GST`/`MwSt.`/`TVA`/`IVA`/`KDV`), and deterministic escalation playbooks.
 - **Tamper-Evident Local Vault & Signed Dossiers:** Preserve untouched originals with separate raw-file and extracted-text **SHA-256** hashes and export portable **Ed25519**-signed audit dossiers verifiable completely offline — no ATHENA account or server required.
 - **Privacy & Ownership by Design:** Sandboxed Apple Silicon native app (`SwiftUI` + `AppKit` + `Rust` core), **AES-256-GCM** Keychain-backed local encryption, optional **Touch ID / Biometric Lock**, free core edition, and an optional one-time **Lifetime Professional** license with zero recurring subscription.
 
