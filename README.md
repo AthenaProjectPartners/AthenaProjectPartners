@@ -43,3 +43,4 @@ Legal, procurement, finance, and consulting professionals frequently face an unc
 - **Terms & EULA:** [kampatient.github.io/athena-support/TERMS.html](https://kampatient.github.io/athena-support/TERMS.html)
 - **LinkedIn Product Updates:** [linkedin.com/company/athena-for-macos](https://www.linkedin.com/company/athena-for-macos/)
 - **Creator & Engineering:** [Kamyar Honarmandi (@kampatient)](https://github.com/kampatient)
+- **Inquiries & Collaborations:** athena.project.partners@gmail.com
